@@ -29,4 +29,9 @@ As an administrator, I want to display the data of the current standings in the 
 
 ![CS308_Team05_Omer_Ozturk_Sprint1_US2 drawio](https://user-images.githubusercontent.com/115625179/203536162-510b7ddb-82f8-4281-8497-640cc65cbc09.png)
 
+E. Alp Unlu's Sequence Diagram: 
+
+![UML_Cloud_host_deployment_diagram-Sayfa -1 drawio](https://user-images.githubusercontent.com/115344168/203539828-1531c266-5d44-42c3-833c-f66cabeb3421.png)
+
+![UML_Cloud_host_deployment_diagram-Sayfa -2 drawio](https://user-images.githubusercontent.com/115344168/203539860-a458c92f-514c-4143-9833-dda638ffa7bd.png)
 
