@@ -1,7 +1,7 @@
 Welcome to the CS308-Team05 wiki!
 
 
-Eren Uluç:
+Eren Uluç Sequence Diagrams:
 
 As a TFF affiliate I should be able activate/deactivate clubs. This would allow us to control which clubs uses our system and changes according to their payment.
 ![Untitled Diagram drawio](https://user-images.githubusercontent.com/115403332/203521368-17fb22e3-d67e-43da-b85c-1da56142b672.png)
