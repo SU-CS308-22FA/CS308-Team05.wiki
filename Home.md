@@ -17,4 +17,14 @@ As a manager, I want to mark the players who joined the match later in the subst
 As an administrator, I want to be able to extract the player names in starting line-up, substitute players and the managers.
 ![image](https://user-images.githubusercontent.com/115705747/203522873-e77ae876-16af-4803-9b6f-bd617cb13a7c.png)
 
+Ömer Can's Sequence Diagrams:
+As a user, I want to access a "Frequently Asked Questions" (FAQ) page in order to navigate through the web app quickly and/or find answers to my questions.
+
+![CS308_Team05_Omer_Ozturk_Sprint1_US1 drawio](https://user-images.githubusercontent.com/115625179/203534333-3a2ff767-9f0f-4436-8dd5-c5755ce08bc2.png)
+
+As an administrator, I want to display the data of the current standings in the Turkish Super League in my web app so that the users can see the current league standing.
+
+
+![CS308_Team05_Omer_Ozturk_Sprint1_US2 drawio](https://user-images.githubusercontent.com/115625179/203536162-510b7ddb-82f8-4281-8497-640cc65cbc09.png)
+
 
