@@ -33,5 +33,23 @@ E. Alp Unlu's Sequence Diagram:
 
 ![UML_Cloud_host_deployment_diagram-Sayfa -1 drawio](https://user-images.githubusercontent.com/115344168/203539828-1531c266-5d44-42c3-833c-f66cabeb3421.png)
 
+Deployment Migration
+
+Acceptance Criteria:
+
+The entire project should be split to client and server branches for easier manuel deployment.
+Each branch should be first deployed into Heroku Cloud Host.
+Afterwards migrate to the Render Cloud Host.
+
+
+As a user, I want to have a comment section for each user. This way I can comment about what I think and can verbalize it.
+
+Acceptance Criteria:
+
+In each user page, when scrolled down there should be a "Comment Section" menu.
+There, I can click "add comment" and write my thoughts on the match.
+I should be able to edit my comment, in addition to delete it if I don't like it.
+I can reply to my own comment so that if I need to specify something without editing my comment, I should be able to.
+
 ![UML_Cloud_host_deployment_diagram-Sayfa -2 drawio](https://user-images.githubusercontent.com/115344168/203539860-a458c92f-514c-4143-9833-dda638ffa7bd.png)
 
