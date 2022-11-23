@@ -1,5 +1,10 @@
 Welcome to the CS308-Team05 wiki!
 
+Our Use Case Diagram for Sprint 1:
+
+![Use_Case_Diagram_Team_05 drawio](https://user-images.githubusercontent.com/115625179/203554747-5cc26e95-2a7e-4304-a81b-56b866bfcd5c.png)
+
+
 
 Eren's Sequence Diagrams:
 
